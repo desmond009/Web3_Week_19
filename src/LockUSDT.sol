@@ -17,7 +17,7 @@ contract LockUSDT {
         // First we check that the user has enough USDT
 
         // IERC20(usdtAddress) => the USDT contract
-        // Here msg.sender => the user
+        // Here msg.sender => the user   => Means UniSwap
         // address(this) => the contract
         require(IERC20(usdtAddress).allowance(msg.sender, address(this)) >= _amount, "Not enough USDT");
 
